@@ -1,8 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const line =
-  "My front door thought I was a burglar and called me to verify myself. I failed.";
+const doorCall = "My front door thought I was a burglar and called me ";
+const selfCheck = "to verify myself. I failed.";
+const line = doorCall + selfCheck;
 if (line.length < 1 || line.length > 140) {
   throw new Error("entry line outside 1-140 characters");
 }
